@@ -148,12 +148,6 @@ An AI-assisted resume analysis tool that evaluates uploaded resumes and provides
 - Improvement suggestions.
 - PDF and DOCX resume upload.
 
-### Team
-
-- Shreyas Khabale
-- Kartik Vijay Gawande
-- Om Farate
-
 ---
 
 ## 4. AI Adaptive UI
